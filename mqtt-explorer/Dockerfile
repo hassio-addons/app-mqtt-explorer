@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.1.0
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.0
 ARG MQTT_EXPLORER_VERSION="35f31973c456a024a37450f5961e4610dc9a9ce0"
 
 # MQTT Explorer is a desktop application first, and its web edition is built
@@ -35,8 +35,8 @@ COPY patches /patches
 # hadolint ignore=DL3003
 RUN \
     apk add --no-cache \
-        nodejs=24.22.3-r0 \
-        npm=11.12.1-r0 \
+        nodejs=26.15.1-r0 \
+        npm=12.2.3-r0 \
         patch=2.8.1-r0 \
         yarn=1.22.22-r1 \
     \
@@ -67,8 +67,8 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 # which is pointed at the app's own storage so that it survives an update.
 RUN \
     apk add --no-cache \
-        nginx=1.30.8-r0 \
-        nodejs=24.22.3-r0 \
+        nginx=1.30.9-r0 \
+        nodejs=26.15.1-r0 \
     \
     && rm -f -r \
         /etc/nginx \
