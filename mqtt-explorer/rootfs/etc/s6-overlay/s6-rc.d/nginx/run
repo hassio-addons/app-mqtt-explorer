@@ -8,5 +8,5 @@
 # Wait for MQTT Explorer to become available
 bashio::net.wait_for 49000 127.0.0.1
 
-bashio::log.info 'Starting NGINX...'
+bashio::log.info "Starting NGINX..."
 exec nginx
