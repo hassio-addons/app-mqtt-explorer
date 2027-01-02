@@ -1,7 +1,7 @@
 """Tests for MQTT Explorer."""
 
 from pytest_homeassistant_app import App, OpenPage
-from pytest_homeassistant_app.basics import *  # noqa: F403
+from pytest_homeassistant_app.basics import *
 
 
 async def test_ingress(shared_app: App) -> None:
